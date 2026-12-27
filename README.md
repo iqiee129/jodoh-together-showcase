@@ -43,7 +43,7 @@ Wedding planning is often spread across chat messages, spreadsheets and vendor e
 </p>
 <p align="center">Couple-side vendor search · Vendor-side business Home</p>
 
-Screenshots are actual local app previews with fictional test accounts, vendors, invite codes and wedding data.
+All eight screenshots were captured directly from the native Android app running on a Medium Phone emulator (1080 × 2400). The local test environment uses fictional accounts, vendors, invite codes and wedding data.
 
 
 ## What I built
