@@ -17,18 +17,34 @@ Wedding planning is often spread across chat messages, spreadsheets and vendor e
 
 ## Interface
 
+### Personalized Home experiences
+
 <p align="center">
+<img src="images/linked-couple-home.png" width="235" alt="Linked couple Home with shared wedding countdown and animated bride and groom">
 <img src="images/bridal-home.png" width="235" alt="Bride's animated Home preview">
+<img src="images/photo-booth-home.png" width="235" alt="Alternative Home scene with a wedding photo booth">
+</p>
+<p align="center">Linked partners · Solo bride · Gender-neutral photo booth</p>
+
+### Shared wedding planning
+
+<p align="center">
 <img src="images/checklist.png" width="235" alt="Shared wedding checklist">
 <img src="images/budget.png" width="235" alt="Shared budget and payments">
-</p>
-<p align="center">Personalized Home · shared tasks · budget tracking</p>
-<p align="center">
-<img src="images/photo-booth-home.png" width="235" alt="Alternative Home scene with a wedding photo booth">
 <img src="images/calendar.png" width="235" alt="Wedding calendar and upcoming task">
 </p>
+<p align="center">Shared tasks · Budget tracking · Wedding calendar</p>
 
-Screenshots are local app previews with fictional test accounts, invite codes and wedding data.
+### Vendor marketplace and business dashboard
+
+<p align="center">
+<img src="images/vendor-search.png" width="235" alt="Couple vendor search with filters, package prices and budget-fit indicators">
+<img src="images/vendor-home.png" width="235" alt="Vendor home with published listing, active packages and incoming booking request">
+</p>
+<p align="center">Couple-side vendor search · Vendor-side business Home</p>
+
+Screenshots are actual local app previews with fictional test accounts, vendors, invite codes and wedding data.
+
 
 ## What I built
 
