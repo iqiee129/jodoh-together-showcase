@@ -22,9 +22,9 @@ Wedding planning is often spread across chat messages, spreadsheets and vendor e
 <p align="center">
 <img src="images/linked-couple-home.png" width="235" alt="Linked couple Home with shared wedding countdown and animated bride and groom">
 <img src="images/bridal-home.png" width="235" alt="Bride's animated Home preview">
-<img src="images/photo-booth-home.png" width="235" alt="Alternative Home scene with a wedding photo booth">
+<img src="images/groom-home.png" width="235" alt="Solo groom Hafiz Home with animated flower market">
 </p>
-<p align="center">Linked partners · Solo bride · Gender-neutral photo booth</p>
+<p align="center">Linked partners · Solo bride · Solo groom</p>
 
 ### Shared wedding planning
 
