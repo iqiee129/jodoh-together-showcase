@@ -38,7 +38,7 @@ Wedding planning is often spread across chat messages, spreadsheets and vendor e
 ### Vendor marketplace and business dashboard
 
 <p align="center">
-<img src="images/vendor-search.png" width="235" alt="Couple vendor search with filters, package prices and budget-fit indicators">
+<img src="images/vendor-search.png" width="235" alt="Couple vendor search with cover photos, filters, package prices and budget-fit indicators">
 <img src="images/vendor-home.png" width="235" alt="Vendor home with published listing, active packages and incoming booking request">
 </p>
 <p align="center">Couple-side vendor search · Vendor-side business Home</p>
